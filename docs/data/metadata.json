@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-05 14:42 UTC",
+  "updated_utc": "2026-12-06 14:42 UTC",
   "failed_last_run": [],
   "indices": {
     "sp500": {
       "ticker": "^GSPC",
-      "first_date": "1927-12-30",
+      "first_date": "1927-12-31",
       "last_date": "2026-12-04",
-      "first_real_date": "1927-12-30",
+      "first_real_date": "1927-12-31",
       "cpi": "US CPI-U (all items)",
       "cpi_sources": [
         "dbnomics:BLS/cu/CUUR0000SA0",
